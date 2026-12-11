@@ -8,6 +8,14 @@ Risky** — from CoinGecko market data, with the numbers behind it. Then connect
 wallet and sign a message to prove you ran the check. The app scans — it does not
 trade. No swap, no transaction, no funds move.
 
+## Download the APK
+
+**[Download Seeker Scan v0.1.0 (APK, ~137 MB)](https://github.com/alkafthok/long-tail-seeker-scan/releases/download/v0.1.0/app-release.apk)**
+
+Install on any Android phone (Seeker or regular Android): allow install from
+unknown sources, open the APK, then paste a token address to scan. No Seeker
+device needed for the demo — wallet connect/sign works with the Fake Wallet.
+
 ## What it checks
 
 | Signal | Source |
