@@ -40,8 +40,15 @@ jobs:
           distribution: temurin
           java-version: 17
 
+      # NOTE: android-actions/setup-android defaults to installing the
+      # obsolete `tools` package, which no longer exists in the SDK
+      # repository ("Failed to find package 'tools'") and fails the run.
+      # Install the exact modern packages the Expo 58 / RN 0.88 build
+      # needs instead. The action accepts SDK licenses itself.
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools platforms;android-36 platforms;android-35 build-tools;36.0.0 build-tools;35.0.0 ndk;27.1.12297006
 
       - name: Build release APK
         run: ./gradlew :app:assembleRelease --no-daemon -q
